@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.log
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Віртуальне середовище
+.venv/
+env/
+ENV/
+.github/
+
+# IDE / редактори
+.idea/
+.idea/Aiesec_oGX_Bot.iml
+
+# Секрети
+.env
+
+# MacOS
+.DS_Store
+
+#Docker
+.dockerignore
+Dockerfile
+fly.toml
+handlers/__pycache__/
+**/__pycache__/
